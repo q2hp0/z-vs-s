@@ -127,7 +127,10 @@ body{
   opacity:.65;
   padding-left:.22em;
 }
-.links{grid-row:2;margin-top:26px}
+.links{
+  grid-row:2;
+  margin-top:26px;
+}
 .links.zenobia{
   grid-column:1;
   text-align:right;
@@ -139,7 +142,9 @@ body{
   --c:var(--pink);
 }
 .links a{
-  display:block;
+  display:flex;
+  align-items:center;
+  min-height:42px;
   padding:8px 0;
   color:var(--text);
   text-decoration:none;
@@ -147,11 +152,18 @@ body{
   font-size:1.08rem;
   font-weight:600;
   letter-spacing:.11em;
+  white-space:nowrap;
   border-bottom:1px solid rgba(255,255,255,.12);
   transition:color .2s,letter-spacing .2s;
 }
+.links.zenobia a{justify-content:flex-end}
+.links.sora a{justify-content:flex-start}
 .links a:first-child{border-top:1px solid var(--c)}
-.links a::after{content:" ↗";color:var(--c);font-size:1rem}
+.links a::after{
+  content:" ↗";
+  color:var(--c);
+  font-size:1rem;
+}
 .links a:hover{
   color:var(--c);
   letter-spacing:.16em;
@@ -199,12 +211,13 @@ body{
   .links a{
     font-size:.94rem;
     padding:7px 0;
+    min-height:38px;
   }
 }
 </style>
 </head>
-
 <body>
+
 <div class="grid-lines"></div>
 
 <main class="layout">
@@ -226,9 +239,25 @@ body{
 
       <a href="https://github.com/zenobiatranoss/GonvertJS" target="_blank" rel="noopener">GonvertJS</a>
 
-      <a href="https://github.com/zenobiatranoss/EyeOFmX" target="_blank" rel="noopener">EyeOFmX</a>
+      <a href="https://github.com/zenobiatranoss/bloom-atlas" target="_blank" rel="noopener">bloom-atlas</a>
 
       <a href="https://github.com/zenobiatranoss/wakeline" target="_blank" rel="noopener">wakeline</a>
+
+      <a href="https://github.com/zenobiatranoss/firefox-logger" target="_blank" rel="noopener">firefox-logger</a>
+
+      <a href="https://github.com/zenobiatranoss/EyeOFmX" target="_blank" rel="noopener">EyeOFmX</a>
+
+      <a href="https://github.com/zenobiatranoss/YT-AdBlocker" target="_blank" rel="noopener">YT-AdBlocker</a>
+
+      <a href="https://github.com/zenobiatranoss/skytrace" target="_blank" rel="noopener">skytrace</a>
+
+      <a href="https://github.com/zenobiatranoss/NT-MUSIC" target="_blank" rel="noopener">NT-MUSIC</a>
+
+      <a href="https://github.com/zenobiatranoss/lumen" target="_blank" rel="noopener">lumen</a>
+
+      <a href="https://github.com/zenobiatranoss/service-core" target="_blank" rel="noopener">service-core</a>
+
+      <a href="https://github.com/zenobiatranoss/tdl-code" target="_blank" rel="noopener">tdl-code</a>
 
     </nav>
 
@@ -236,9 +265,25 @@ body{
 
       <a href="https://github.com/q2hp0/virex" target="_blank" rel="noopener">virex</a>
 
+      <a href="https://github.com/q2hp0/stack-switching" target="_blank" rel="noopener">stack-switching</a>
+
+      <a href="https://github.com/q2hp0/nova" target="_blank" rel="noopener">nova</a>
+
       <a href="https://github.com/q2hp0/ratwatch" target="_blank" rel="noopener">ratwatch</a>
 
+      <a href="https://github.com/q2hp0/ap-" target="_blank" rel="noopener">ap-</a>
+
       <a href="https://github.com/q2hp0/ELFscope" target="_blank" rel="noopener">ELFscope</a>
+
+      <a href="https://github.com/q2hp0/alansare-cheat" target="_blank" rel="noopener">alansare-cheat</a>
+
+      <a href="https://github.com/q2hp0/luckyware" target="_blank" rel="noopener">luckyware</a>
+
+      <a href="https://github.com/q2hp0/ash" target="_blank" rel="noopener">ash</a>
+
+      <a href="https://github.com/q2hp0/despair" target="_blank" rel="noopener">despair</a>
+
+      <a href="https://github.com/q2hp0/dick" target="_blank" rel="noopener">dick</a>
 
     </nav>
 
